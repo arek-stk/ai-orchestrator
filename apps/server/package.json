@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@fastify/cookie": "^11.1.6",
-    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/rate-limit": "^11.3.1",
     "@orch/core": "*",
     "@orch/db": "*",
     "@orch/integrations": "*",
